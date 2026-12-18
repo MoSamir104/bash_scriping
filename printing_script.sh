@@ -86,7 +86,9 @@
 # username="mina"
 # password="12345"
 
-# read -p "Enter The UserName: " user
+# read -p "Enter The UserName: " userAsk the user to enter one character. Use case to check whether it is: - A lowercase letter. - An uppercase letter. - A number. - A special character.
+
+Hint: shopt -s extglob.
 # read -p "Enter The Password: " pass
 
 # if [ "$username" = "$user" ] && [ "$password" = "$pass" ]; then
@@ -94,23 +96,51 @@
 # else
 #     echo "Login Failed."
 # fi
-# #----------------------------------------------------------------
+# # #----------------------------------------------------------------
 
-read -p "Enter the first number: " firstnum
-read -p "Enter the second number: " secondnum
-read -p "Enter the opertation: " operation
+# read -p "Enter the first number: " firstnum
+# read -p "Enter the second number: " secondnum
+# read -p "Enter the opertation: " operation
 
-total=0
+# total=0
 
-if [ "$operation" = "+" ]; then
-    ((total=firstnum + secondnum))
-elif [ "$operation" = "-" ]; then
-    ((total=firstnum - secondnum))
-elif [ "$operation" = "*" ]; then
-    ((total=firstnum * secondnum))
-elif [ "$operation" = "/" ]; then
-    ((total=firstnum / secondnum))
-else
-    echo "Invalid Operation"
-fi
-echo "the total is $total"
+# if [ "$operation" = "+" ]; then
+#     ((total=firstnum + secondnum))
+# elif [ "$operation" = "-" ]; then
+#     ((total=firstnum - secondnum))
+# elif [ "$operation" = "*" ]; then
+#     ((total=firstnum * secondnum))
+# elif [ "$operation" = "/" ]; then
+#     ((total=firstnum / secondnum))
+# else
+#     echo "Invalid Operation"
+# fi
+# echo "the total is $total"
+
+# #------------------------------------------------------------
+
+# read -p "Enter a number from 1 to 7: " num
+
+# if [ "$num" -eq 1 ]; then
+#     echo "Saturday"
+# elif [ "$num" -eq 2 ]; then
+#     echo "Sunday"
+# elif [ "$num" -eq 3 ]; then
+#     echo "Monday"
+# elif [ "$num" -eq 4 ]; then
+#     echo "Tuesday"
+# elif [ "$num" -eq 5 ]; then
+#     echo "Wednesday"
+# elif [ "$num" -eq 6 ]; then
+#     echo "Thursday"
+# elif [ "$num" -eq 7 ]; then
+#     echo "Friday"
+# else
+#     echo "Invalid number. Please enter a number from 1 to 7."
+# fi
+##-----------------------------------------------------------------
+
+
+
+
+
